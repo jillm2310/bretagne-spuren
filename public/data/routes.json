@@ -1,0 +1,313 @@
+[
+  {
+    "id": 1,
+    "title": "Landrellec",
+    "description": "Diese Route folgt der Küste der Bretagne und verbindet verschiedene Orte, an denen ich unterwegs angehalten habe. Der Weg führt über Felsen, durch Sandflächen und entlang schmaler Pfade. Während der Wanderung habe ich Dinge gesammelt, beobachtet und festgehalten. Steine, Muscheln, Strukturen im Sand und Veränderungen im Licht. Die Bilder und Aufnahmen zeigen einzelne Fragmente dieser Strecke. Zusammen ergeben sie eine persönliche Spur entlang der Küste.",
+    "geojson": "/data/route1/tracks.geojson",
+    "icon": "shell.svg",
+    "media": [
+      {
+        "type": "image",
+        "src": "/assets/images/route1/01.jpg",
+        "caption": "Ein Moment, der nur kurz sichtbar war"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route1/02.jpg",
+        "caption": "Ein Weg zwischen Land und Meer, der sich langsam entlang der Küstenlinie zieht"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route1/04.jpg",
+        "caption": "Die Küste öffnet sich in ruhigen Schichten aus Sand und Stein"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route1/05.jpg",
+        "caption": "Ein einzelner Stein, freigelegt zwischen Körnern und Spuren der Bewegung"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route1/06.jpg",
+        "caption": "Spuren des ablaufenden Wassers. Linien, die nur für einen Moment sichtbar sind"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route1/07.jpg",
+        "caption": "Gesammelte Muscheln. mitgenommen als kleine Erinnerung an den Ort"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route1/08.jpg",
+        "caption": "Gesammelte Fragmente werden sortiert, geordnet und neu betrachtet"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route1/09.jpg",
+        "caption": "Wasser läuft über Granitflächen und zeichnet flüchtige Linien in die Oberfläche"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route1/10.jpg",
+        "caption": "Gesammelte Steine am Strand"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route1/11.jpg",
+        "caption": "Strukturen, die sich über Zeit angesammelt haben. Dicht, zufällig und zugleich geordnet"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Trégastel",
+    "description": "Diese Route beginnt am Übergang zwischen Sand, Felsen und Bäumen und folgt der Küste in kleinen Abschnitten. Der Weg ist nicht klar vorgegeben, sondern entsteht durch das Gehen selbst. Unterwegs habe ich Dinge gesammelt, beobachtet und angeordnet. Manche Stellen laden dazu ein, länger zu bleiben und genauer hinzusehen.",
+    "geojson": "/data/route2/tracks.geojson",
+    "icon": "compass.svg",
+    "media": [
+      {
+        "type": "image",
+        "src": "/assets/images/route2/01.jpg",
+        "caption": "Das Licht wird weicher, die Farben ruhiger"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route2/02.jpg",
+        "caption": "Der Übergang zwischen Wald und Meer. Wind bewegt die Bäume, aber der Ort bleibt ruhig"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route2/03.jpg",
+        "caption": "Ein paar Muscheln finden einen Platz in einer Kuhle im Stein"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route2/04.jpg",
+        "caption": "Dinge, die ich unterwegs aufgehoben habe. So klein, aber irgendwie bedeutungsvoll"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route2/05.jpg",
+        "caption": "Spuren im Sand, die vom Wasser gezeichnet werden"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route2/06.jpg",
+        "caption": "Die Struktur des Holzes wirkt für mich fast wie eine Landschaft für sich"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route2/07.jpg",
+        "caption": "Ein Fundstück vom Weg"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route2/08.jpg",
+        "caption": "Weite, offene Fläche. Der Blick geht automatisch in die Ferne"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route2/09.jpg",
+        "caption": "Viele kleine Formen, die sich überlagern. Erst chaotisch, dann entsteht eine Ordnung"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Perros-Guirec",
+    "description": "Diese Route führt durch die Granitlandschaft der Rosa-Granitküste, in der Felsen wie gestapelte Formen im Raum stehen. Der Weg verläuft zwischen den großen Strukturen, die sich immer wieder verändern und neue Perspektiven auf das Meer öffnen. Beim Gehen verschiebt sich der Blick ständig. Zwischen Details im Stein und weiten Ausblicken über die Küste. Die Route wird hier zu einer Folge von Blicken, zwischen Nähe und Distanz, zwischen Form und Bewegung.",
+    "geojson": "/data/route3/tracks.geojson",
+    "icon": "hiking.svg",
+    "media": [
+      {
+        "type": "image",
+        "src": "/assets/images/route3/01.jpg"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route3/02.jpg",
+        "caption": "Bäume wirken auf mich so ruhig im Gegensatz zum rauen Meer"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route3/03.jpg",
+        "caption": "Ein Netz aus Wurzeln"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route3/04.jpg",
+        "caption": "Ein Zwischenraum, der kurz einen Durchblick ermöglicht"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route3/05.jpg",
+        "caption": "Hier erkenne ich einen Dinosaurierkopf im Felsen"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route3/06.jpg",
+        "caption": "Ein gebauter Ort zwischen natürlichen Strukturen. Ich habe mich gefragt wie es ist, dort zu wohnen"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route3/07.jpg",
+        "caption": "Oberflächen, die durch Zeit geformt wurden. Weich, obwohl sie aus Stein sind"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route3/08.jpg"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route3/09.jpg",
+        "caption": "Manchmal hatte ich das Gefühl, als wäre ich auf einem anderen Planeten"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route3/10.jpg",
+        "caption": "Ein Moment, in dem sich die Landschaft öffnet und der Blick weit wird"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route3/11.jpg"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route3/12.jpg"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route3/13.jpg"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route3/14.jpg",
+        "caption": "Wohin führt der Weg?"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route3/15.jpg",
+        "caption": "Der eigene Körper wirkt klein im Verhältnis zur Landschaft"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route3/16.jpg",
+        "caption": "Das Meer trifft auf die Felsen und verändert ihre Oberfläche kontinuierlich"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route3/17.jpg",
+        "caption": "Felsen, die wie übereinandergelegt wirken. Fast zu genau, um zufällig zu sein"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Plouha",
+    "description": "Diese Route verläuft entlang höher gelegener Küstenabschnitte mit weiten Blicken über das Meer. Der Weg folgt den Klippen und öffnet immer wieder neue Perspektiven auf Buchten, Felsformationen und entfernte Küstenlinien. Im Gegensatz zu anderen Routen entsteht hier weniger Nähe zu einzelnen Dingen, sondern eher ein Gefühl von Distanz. Beim Gehen verändert sich vor allem die Perspektive.",
+    "geojson": "/data/route4/converted.geojson",
+    "icon": "sunrise.svg",
+    "media": [
+      {
+        "type": "image",
+        "src": "/assets/images/route4/01.jpg"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route4/02.jpg",
+        "caption": "Der Blick fällt nach unten und öffnet gleichzeitig den Raum nach vorne"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route4/03.jpg"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route4/04.jpg",
+        "caption": "Die Küste zieht sich in weichen Linien durch die Landschaft"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route4/05.jpg",
+        "caption": "Ein einzelner Punkt im Wasser, isoliert und ruhig"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route4/06.jpg",
+        "caption": "Bewegung ohne festen Bezugspunkt. Nur Struktur und Rhythmus"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route4/07.jpg"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route4/08.jpg",
+        "caption": "Schichten von Landschaft, die sich nach hinten auflösen"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route4/09.jpg",
+        "caption": "Die Nähe zum Rand verändert die Wahrnehmung von Höhe und Tiefe"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route4/10.jpg",
+        "caption": "Ein klarer Übergang zwischen Wasser und Himmel"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Tréguier",
+    "description": "Diese Route führt nicht entlang offener Küstenabschnitte, sondern durch bewohnte Orte in der Bretagne. Der Weg verläuft durch kleine Straßen, entlang von Häusern, Höfen und Wasserläufen. Im Gegensatz zu den anderen Routen steht hier weniger die Landschaft im Vordergrund, sondern die Spuren von Leben im Raum. Fassaden, Türen, Materialien und Details, die über Zeit entstanden sind.",
+    "geojson": "/data/route5/converted-2.geojson",
+    "icon": "trail.svg",
+    "media": [
+      {
+        "type": "image",
+        "src": "/assets/images/route5/01.jpg",
+        "caption": "Die Struktur der Steine und die Farbe der Fensterläden prägen den ersten Eindruck des Ortes"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route5/02.jpg",
+        "caption": "Eine einzelne Farbe, die im Raum hängen bleibt"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route5/03.jpg",
+        "caption": "Das Wasser verlangsamt den Blick, alles wirkt ruhiger"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route5/04.jpg",
+        "caption": "Gebäude, die direkt am Wasser stehen und Teil der Landschaft werden"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route5/05.jpg"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route5/06.jpg",
+        "caption": "Ein Ort, der sich entlang des Wassers entwickelt"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route5/07.jpg",
+        "caption": "Das Licht verändert die Oberfläche und macht Details sichtbar, die sonst unauffällig bleiben"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route5/08.jpg",
+        "caption": "Ein kurzer Durchgang zwischen Häusern, fast unscheinbar, aber prägend für den Weg"
+      },
+      {
+        "type": "image",
+        "src": "/assets/images/route5/09.jpg",
+        "caption": "Kleine Elemente, die zeigen, wie der Ort genutzt und verändert wird"
+      }
+    ]
+  }
+]
